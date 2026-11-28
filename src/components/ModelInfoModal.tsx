@@ -115,7 +115,7 @@ export const ModelInfoModal: React.FC<ModelInfoModalProps> = ({ isOpen, onClose,
               <div>
                 <span className="text-slate-400">Kreator: </span>
                 <span className="text-slate-200 font-mono font-medium">
-                  {stats?.author || 'Dzaky Nafil'}
+                  {stats?.author || 'Muhammad Dzaky Nafil'}
                 </span>
               </div>
               <div className="sm:col-span-2">
