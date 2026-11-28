@@ -27,7 +27,7 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({ progress, status }
           Maskot Burung Hantu Veterna
         </h3>
         <p className="text-xs text-slate-400 mt-1 mb-5">
-          Memuat Model 3D Ksatria Bersayap & Helm Kristal Es...
+          Memuat Model(pastikan internet anda stabil)
         </p>
 
         {/* Progress Bar */}
